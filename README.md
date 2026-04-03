@@ -26,7 +26,7 @@ This project analyzes Netflix content data (8,800+ titles) using Power BI to unc
 
 ## 📷 Dashboard Preview
 
-![Dashboard](dashboard_overview.jpeg)
+![Dashboard](Dashboard_Overview.jpeg)
 
 ---
 
